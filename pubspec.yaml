@@ -1,26 +1,28 @@
 name: xylophone
 description: A new Flutter application.
 
+publish_to: 'none'
+
 version: 1.0.0+1
 
 environment:
-  sdk: ">=2.1.0 <3.0.0"
+  # 幫你把原本有問題的 sdk: "<4.0.0" 改為最安全、標準的 Dart 3 區間
+  sdk: ">=3.0.0 <4.0.0"
 
 dependencies:
   flutter:
     sdk: flutter
 
-  cupertino_icons: ^0.1.2
-  # Use Audioplayers dependency version 0.17.4
+  cupertino_icons: ^1.0.8
+  # 相容於你目前 Flutter 3.38.6 的現代版 audioplayers
+  audioplayers: ^6.7.1
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
 
 flutter:
-
   uses-material-design: true
 
   assets:
     - assets/
-
